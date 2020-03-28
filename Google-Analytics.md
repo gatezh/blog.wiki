@@ -5,7 +5,6 @@
 Adding GA boils down to pasting a built-in *template* into `<head>` (whichever template holds that tag.)
 
 
-
 > **IMPORTANT**
 >
 > Make sure to properly position `googleAnalytics = "UA-123-45"` in`confit.toml` file.
