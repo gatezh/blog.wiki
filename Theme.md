@@ -27,4 +27,7 @@ Built in 22 ms
 Error: error building site: render: failed to render pages: render of "/" failed: "/Users/sergii/Code/blog/layouts/_default/baseof.html:4:5": execute of template failed: template: index.html:4:5: executing "index.html" at <partial "head.html" .>: error calling partial: execute of template failed: html/template:partials/head.html:3:14: no such template "_internal/google_analytics_async.html"
 ```
 
+To fix that the following was done:
+- Remove `published` keys from front matter (where it was present)
+- Fix Google Analytics in `head.html` partial: replace `_internal/google_analytics_async.html` with `_internal/google_analytics.html`
 
