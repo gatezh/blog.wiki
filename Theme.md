@@ -7,7 +7,8 @@ Followed the **Download and Unzip** method from [Wiki](https://github.com/aditya
 
 ## Fixing incompatibilities
 There are multiple errors when running `hugo server` command:
-```
+
+```bash
 hugo server
 Watching for changes in /Users/sergii/Code/blog/{archetypes,assets,content,layouts,static,themes}
 Watching for config changes in /Users/sergii/Code/blog/config.yaml
