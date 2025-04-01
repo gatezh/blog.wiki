@@ -31,18 +31,18 @@ To fix that the following was done:
 - [x] Remove `published` keys from front matter (where it was present)
 - [x] Fix Google Analytics in `head.html` partial: replace `_internal/google_analytics_async.html` with `_internal/google_analytics.html`
 - [x] In `config.yaml` replace
-  ```
+  ```yaml
   author:
-  name: Serge Gatezh
+    name: Serge Gatezh
   ```
   with
-  ```
+  ```yaml
   params:
     author:
       name: Serge Gatezh
   ```
+  > In Hugo v0.124.0 the `.Site.Author` method and the author key in the site configuration were deprecated
 
-  > 
 - [ ] Replace in `head.html`: `.Site.isServer` to `hugo.IsServer`
   > In Hugo version `0.120.0`, the `.Site.IsServer` method was deprecated and replaced with the global function `hugo.IsServer`.
 
