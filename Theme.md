@@ -28,6 +28,9 @@ Error: error building site: render: failed to render pages: render of "/" failed
 ```
 
 To fix that the following was done:
-- Remove `published` keys from front matter (where it was present)
-- Fix Google Analytics in `head.html` partial: replace `_internal/google_analytics_async.html` with `_internal/google_analytics.html`
+- [ ] Remove `published` keys from front matter (where it was present)
+- [ ] Fix Google Analytics in `head.html` partial: replace `_internal/google_analytics_async.html` with `_internal/google_analytics.html`
+- [ ] Replace in `head.html`: `.Site.isServer` to `hugo.IsServer`
+  > In Hugo version `0.120.0`, the `.Site.IsServer` method was deprecated and replaced with the global function `hugo.IsServer`.
+
 
